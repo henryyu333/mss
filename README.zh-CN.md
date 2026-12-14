@@ -112,4 +112,4 @@ JSON schema 版本 2 见 [JSON 输出](docs/json-output.md)。`exact`、`close`�
 
 MSS 派生自 [deja-vu](https://github.com/vshulcz/deja-vu)，共享本地会话索引、搜索和模式脱敏的基础。**2026-10-08** 观察到的上游 README 还描述了可选自动召回/hooks、MCP 集成、记忆整理（例如决策 promotion）以及同步/交接。MSS 有意不保留这些能力，专注明确调用的 CLI/Skill 召回。上游同样允许仅安装二进制进行搜索；区别在于 MSS 保留的范围更小，不是“所有记忆系统都每轮运行”。这里不声称有独立证据证明速度或准确率更优。
 
-MIT：[LICENSE](LICENSE) 保留上游署名和许可义务。另见[架构](docs/ARCHITECTURE.md)与[贡献指南](CONTRIBUTING.md)。
+MIT：[LICENSE](LICENSE) 保留上游版权与许可声明；[NOTICE](NOTICE) 记录 deja-vu 的派生来源。另见[架构](docs/ARCHITECTURE.md)与[贡献指南](CONTRIBUTING.md)。

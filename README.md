@@ -195,5 +195,6 @@ recall. Upstream also permits binary-only search; the distinction is MSS's
 smaller retained scope, not a claim that all memory systems run every turn.
 No independent speed or accuracy superiority is claimed.
 
-MIT: [LICENSE](LICENSE) retains upstream attribution and license obligations.
+MIT: [LICENSE](LICENSE) retains the upstream copyright and permission notice;
+[NOTICE](NOTICE) records the deja-vu derivation.
 See [architecture](docs/ARCHITECTURE.md) and [contributing](CONTRIBUTING.md).
